@@ -14,7 +14,7 @@ neovim
 git
 tmux
 stow
-main
+maim
 xclip
 xdotool
 tree
