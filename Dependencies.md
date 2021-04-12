@@ -16,8 +16,10 @@ tmux
 stow
 maim
 xclip
+xdo
 xdotool
 tree
+xdotool
 qrencode
 alsa-utils
 pulseaudio
@@ -53,7 +55,6 @@ libwm-git
 otb-scientifica
 siji
 wmutils-git
-xdo-git
 xtitle-git
 ```
 
