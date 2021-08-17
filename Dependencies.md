@@ -52,10 +52,6 @@ AUR dependencies:
 ```
 lemonbar-xft-git
 libwm-git
-otb-scientifica
-siji
 wmutils-git
 xtitle-git
 ```
-
-> use the `bdf` version for `siji`.
