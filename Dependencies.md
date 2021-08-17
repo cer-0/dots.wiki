@@ -17,7 +17,6 @@ stow
 maim
 xclip
 xdo
-xdotool
 tree
 xdotool
 qrencode
@@ -25,8 +24,8 @@ alsa-utils
 pulseaudio
 pulsemixer
 nnn
-ncmpcpp
 mpd
+ncmpcpp
 mpc
 mpv
 feh
