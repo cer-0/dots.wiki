@@ -34,6 +34,7 @@ zathura-pdf-poppler
 noto-fonts-emoji
 noto-fonts-cjk
 terminus-font
+ttf-jetbrains-mono
 firefox
 irssi
 telegram-desktop
