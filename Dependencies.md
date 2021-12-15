@@ -37,11 +37,8 @@ noto-fonts-cjk
 terminus-font
 ttf-jetbrains-mono
 ttf-ibm-plex
-firefox
 irssi
 pass
-thunar
-thunar-volman
 gvfs
 gvfs-mtp
 papirus-icon-theme
@@ -57,4 +54,19 @@ lemonbar-xft-git
 libwm-git
 wmutils-git
 xtitle-git
+```
+
+Optional dependencies:
+
+```
+hunspell
+hunspell-en_us
+hunspell-es_mx
+firefox
+chromium
+thunar
+thunar-volman
+throttled
+dosfstools
+p7zip
 ```
