@@ -21,9 +21,8 @@ xdo
 tree
 xdotool
 qrencode
-alsa-utils
-pulseaudio
-pulsemixer
+pipewire
+pipewire-pulse
 nnn
 mpd
 ncmpcpp
