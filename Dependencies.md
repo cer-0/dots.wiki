@@ -3,6 +3,7 @@ These are the dependencies for the setup:
 ```
 xorg
 xorg-xinit
+xorg-xbacklight
 iwd
 bspwm
 sxhkd
@@ -35,13 +36,14 @@ noto-fonts-emoji
 noto-fonts-cjk
 terminus-font
 ttf-jetbrains-mono
+ttf-ibm-plex
 firefox
 irssi
-telegram-desktop
-pass 
+pass
 thunar
 thunar-volman
 gvfs
+gvfs-mtp
 papirus-icon-theme
 ```
 
@@ -50,6 +52,7 @@ papirus-icon-theme
 AUR dependencies:
 
 ```
+paru-bin
 lemonbar-xft-git
 libwm-git
 wmutils-git
