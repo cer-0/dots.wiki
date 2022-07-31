@@ -12,41 +12,33 @@ neovim
 git
 tmux
 stow
+grim
 slurp
+jq
 wl-clipboard
 tree
 pipewire
 pipewire-pulse
 pulsemixer
 nnn
-imv
 mpd
 ncmpcpp
 mpc
-mpv
-feh
-zathura
-zathura-pdf-poppler
-noto-fonts-emoji
-noto-fonts-cjk
-terminus-font
 ttf-jetbrains-mono
-ttf-ibm-plex
-irssi
+ttf-nerd-fonts-symbols
 pass
 ```
 
 > Note this are the names of the packages for Arch Linux.
 
-AUR dependencies:
-
-```
-paru-bin
-```
-
 Optional dependencies:
 
 ```
+udisks2
+imv
+mpv
+zathura
+zathura-pdf-poppler
 hunspell
 hunspell-en_us
 hunspell-es_mx
@@ -54,7 +46,18 @@ qrencode
 firefox
 chromium
 emacs
+irssi
 throttled
 dosfstools
 p7zip
+noto-fonts-emoji
+noto-fonts-cjk
+terminus-font
+ttf-ibm-plex
+```
+
+AUR dependencies:
+
+```
+paru-bin
 ```
