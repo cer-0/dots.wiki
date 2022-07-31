@@ -1,29 +1,25 @@
 These are the dependencies for the setup:
 
 ```
-xorg
-xorg-xinit
-xorg-xbacklight
-iwd
-bspwm
-sxhkd
+wayland
+xorg-xwayland
+sway
+swaylock
 alacritty
-rofi
-dunst
-picom
+wofi
+mako
 neovim
 git
 tmux
 stow
-maim
-xclip
-xdo
+slurp
+wl-clipboard
 tree
-xdotool
-qrencode
 pipewire
 pipewire-pulse
+pulsemixer
 nnn
+imv
 mpd
 ncmpcpp
 mpc
@@ -38,9 +34,6 @@ ttf-jetbrains-mono
 ttf-ibm-plex
 irssi
 pass
-gvfs
-gvfs-mtp
-papirus-icon-theme
 ```
 
 > Note this are the names of the packages for Arch Linux.
@@ -49,10 +42,6 @@ AUR dependencies:
 
 ```
 paru-bin
-lemonbar-xft-git
-libwm-git
-wmutils-git
-xtitle-git
 ```
 
 Optional dependencies:
@@ -61,10 +50,10 @@ Optional dependencies:
 hunspell
 hunspell-en_us
 hunspell-es_mx
+qrencode
 firefox
 chromium
-thunar
-thunar-volman
+emacs
 throttled
 dosfstools
 p7zip
