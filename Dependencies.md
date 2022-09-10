@@ -2,38 +2,36 @@ These are the dependencies for the setup:
 
 ```
 wayland
-xorg-xwayland
 sway
 swaylock
+xorg-xwayland
+xdg-desktop-portal
+xdg-desktop-portal-wlr
 alacritty
 wofi
+libnotify
 mako
 neovim
 git
 tmux
 stow
-grim
-slurp
-jq
-wl-clipboard
-tree
 pipewire
 pipewire-pulse
+libpipewire02
 pulsemixer
-nnn
-mpd
-ncmpcpp
-mpc
 ttf-jetbrains-mono
-ttf-nerd-fonts-symbols
-pass
+ttf-nerd-fonts-symbols-2048-em-mono
 ```
 
 > Note this are the names of the packages for Arch Linux.
 
-Optional dependencies:
+Additional packages required for the setup:
 
 ```
+nnn
+mpd
+ncmpcpp
+mpc
 udisks2
 imv
 mpv
@@ -44,20 +42,26 @@ hunspell-en_us
 hunspell-es_mx
 qrencode
 firefox
-chromium
 emacs
 irssi
+grim
+slurp
+jq
+wl-clipboard
+tree
 throttled
 dosfstools
-p7zip
+pass
+unzip
 noto-fonts-emoji
 noto-fonts-cjk
 terminus-font
 ttf-ibm-plex
+ttf-dejavu
 ```
 
 AUR dependencies:
 
 ```
-paru-bin
+paru-bin brave
 ```
