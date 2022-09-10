@@ -20,7 +20,7 @@ pipewire-pulse
 libpipewire02
 pulsemixer
 ttf-jetbrains-mono
-ttf-nerd-fonts-symbols-2048-em-mono
+otf-font-awesome
 ```
 
 > Note this are the names of the packages for Arch Linux.
