@@ -1,4 +1,4 @@
-These are the "core" dependencies, have in mind this is the Arch Linux package name:
+The "core" dependencies, have in mind these are the Arch Linux package names:
 
 ```
 wayland
