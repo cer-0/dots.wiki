@@ -1,16 +1,17 @@
-These are the dependencies for the setup:
+These are the "core" dependencies, have in mind this is the Arch Linux package name:
 
 ```
 wayland
 sway
 swaylock
+waybar
 xorg-xwayland
 xdg-desktop-portal
 xdg-desktop-portal-wlr
 alacritty
 wofi
-libnotify
 mako
+libnotify
 neovim
 git
 tmux
@@ -20,12 +21,11 @@ pipewire-pulse
 libpipewire02
 pulsemixer
 ttf-jetbrains-mono
+ttf-dejavu
 otf-font-awesome
 ```
 
-> Note this are the names of the packages for Arch Linux.
-
-Additional packages required for the setup:
+Additional packages I use for the setup:
 
 ```
 nnn
@@ -57,7 +57,7 @@ noto-fonts-emoji
 noto-fonts-cjk
 terminus-font
 ttf-ibm-plex
-ttf-dejavu
+bash-completion
 ```
 
 AUR dependencies:
