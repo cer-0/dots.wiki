@@ -46,6 +46,7 @@ emacs
 irssi
 grim
 slurp
+swappy
 jq
 wl-clipboard
 tree
