@@ -3,6 +3,7 @@ The "core" dependencies, have in mind these are the Arch Linux package names:
 ```
 wayland
 sway
+swaybg
 swaylock
 waybar
 xorg-xwayland
@@ -59,6 +60,7 @@ noto-fonts-cjk
 terminus-font
 ttf-ibm-plex
 bash-completion
+xdg-user-dirs
 ```
 
 AUR dependencies:
