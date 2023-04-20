@@ -19,7 +19,7 @@ tmux
 stow
 pipewire
 pipewire-pulse
-libpipewire02
+libpipewire
 pulsemixer
 ttf-jetbrains-mono
 ttf-dejavu
@@ -66,5 +66,5 @@ xdg-user-dirs
 AUR dependencies:
 
 ```
-paru-bin brave
+paru-bin
 ```
