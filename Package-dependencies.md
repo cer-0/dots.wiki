@@ -2,7 +2,7 @@ The "core" dependencies, have in mind these are the Arch Linux package names:
 
 ```
 wayland
-sway
+river
 swaybg
 swaylock
 waybar
@@ -10,7 +10,7 @@ xorg-xwayland
 xdg-desktop-portal
 xdg-desktop-portal-wlr
 alacritty
-wofi
+bemenu
 mako
 libnotify
 neovim
@@ -22,7 +22,6 @@ pipewire-pulse
 libpipewire
 pulsemixer
 ttf-jetbrains-mono
-ttf-dejavu
 otf-font-awesome
 ```
 
@@ -43,7 +42,7 @@ hunspell-en_us
 hunspell-es_mx
 qrencode
 firefox
-emacs
+emacs-wayland
 irssi
 grim
 slurp
@@ -53,7 +52,6 @@ wl-clipboard
 tree
 throttled
 dosfstools
-pass
 unzip
 noto-fonts-emoji
 noto-fonts-cjk
@@ -67,4 +65,5 @@ AUR dependencies:
 
 ```
 paru-bin
+mpdris2-rs
 ```
