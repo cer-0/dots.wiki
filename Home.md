@@ -1,4 +1,4 @@
 Welcome to the dots wiki!
 
 Contents:
-* [[Dependencies|dependencies]]
+* [[Dependencies|Package dependencies]]
