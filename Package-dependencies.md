@@ -6,7 +6,6 @@ river
 swaybg
 swaylock
 waybar
-xorg-xwayland
 xdg-desktop-portal
 xdg-desktop-portal-wlr
 alacritty
@@ -40,14 +39,12 @@ zathura-pdf-poppler
 hunspell
 hunspell-en_us
 hunspell-es_mx
-qrencode
 firefox
 emacs-wayland
 irssi
 grim
 slurp
 swappy
-jq
 wl-clipboard
 tree
 throttled
@@ -66,4 +63,5 @@ AUR dependencies:
 ```
 paru-bin
 mpdris2-rs
+wlopm
 ```
