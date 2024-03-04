@@ -8,6 +8,7 @@ swaylock
 waybar
 xdg-desktop-portal
 xdg-desktop-portal-wlr
+kanshi
 alacritty
 bemenu
 mako
@@ -63,5 +64,5 @@ AUR dependencies:
 ```
 paru-bin
 mpdris2-rs
-wlopm
+wlr-randr
 ```
